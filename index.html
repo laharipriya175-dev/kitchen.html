@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kitchen Stories with Lahari</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app">
+    <!-- Page 1: Welcome -->
+    <section class="page active" id="page-1" style="--bg: url('https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?w=1600&q=80&auto=format&fit=crop');">
+      <div class="overlay"></div>
+      <div class="content center">
+        <h1 class="title">Kitchen Stories with Lahari</h1>
+        <div class="avatar-wrapper">
+          <img class="avatar" src="profile.jpg" alt="Lahari Profile" />
+        </div>
+        <p class="subtitle">Lahari Priya</p>
+        <button class="btn primary pulse" onclick="goToPage(2)">Explore</button>
+      </div>
+    </section>
+
+    <!-- Page 2: Precautions -->
+    <section class="page" id="page-2" style="--bg: url('https://images.unsplash.com/photo-1495546968767-f0573cca821e?w=1600&q=80&auto=format&fit=crop');">
+      <div class="overlay"></div>
+      <div class="content">
+        <h2 class="heading">Kitchen Safety Precautions</h2>
+        <ul class="points">
+          <li class="point ani-stagger">Always wash your hands</li>
+          <li class="point ani-stagger">Cook food to proper temperature</li>
+          <li class="point ani-stagger">Handle hot items with care</li>
+          <li class="point ani-stagger">Wear appropriate clothing & store flammables away from fire</li>
+        </ul>
+        <blockquote class="quote ani-fade">“Good food is the foundation of genuine happiness.”</blockquote>
+        <div class="actions" style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn ghost" onclick="goToPage(1)">⬅ Back</button>
+          <button class="btn primary" onclick="goToPage(3)">➡ Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 3: Menu -->
+    <section class="page" id="page-3" style="--bg: url('https://images.unsplash.com/photo-1544025162-d76694265947?w=1600&q=80&auto=format&fit=crop');">
+      <div class="overlay"></div>
+      <div class="content">
+        <h2 class="heading">Today's Recipes</h2>
+        <p class="lead"><strong>Click the recipes to cook, I will help you to cook 🍳</strong></p>
+        <div class="menu-grid">
+          <button class="btn card" onclick="goToPage(4)">Paneer Curry</button>
+          <button class="btn card" onclick="goToPage(5)">Veg Biryani</button>
+          <button class="btn card" onclick="goToPage(6)">Sambar Rice</button>
+          <button class="btn card" onclick="goToPage(7)">Payasam</button>
+          <button class="btn card" onclick="goToPage(8)">Sweet Pongal</button>
+        </div>
+        <div class="actions" style="display:flex; gap:10px; flex-wrap:wrap; margin-top:14px">
+          <button class="btn ghost" onclick="goToPage(2)">⬅ Back</button>
+          <button class="btn primary" onclick="goToPage(9)">➡ Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 4: Paneer Curry -->
+    <section class="page" id="page-4" style="--bg: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&q=80&auto=format&fit=crop');">
+      <div class="overlay"></div>
+      <div class="content two-col">
+        <div class="col">
+          <h2 class="heading">Paneer Curry</h2>
+          <div class="card glass">
+            <h3>Ingredients</h3>
+            <ul class="list">
+              <li>200–250g Paneer (cubed, 12–16 pieces)</li>
+              <li>½ tsp Kashmiri red chili powder</li>
+              <li>½ tsp garam masala</li>
+              <li>¼ tsp salt</li>
+              <li>1 tsp crushed kasuri methi</li>
+            </ul>
+            <h3>Process</h3>
+            <p>Add spices + tomato puree, sauté until oil releases. Add cream, water, and paneer cubes. Simmer 3–4 mins.</p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px;">
+              <button class="btn ghost" onclick="goToPage(3)">⬅ Back to Menu</button>
+            </div>
+          </div>
+        </div>
+        <div class="col image-col">
+          <img src="panner.png" alt="Paneer Curry" class="dish-image" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 5: Veg Biryani -->
+    <section class="page" id="page-5" style="--bg: url('https://images.unsplash.com/photo-1512058564366-18510be2db19?w=1600&q=80&auto=format&fit=crop');">
+      <div class="overlay"></div>
+      <div class="content two-col">
+        <div class="col">
+          <h2 class="heading">Veg Biryani</h2>
+          <div class="card glass">
+            <h3>Ingredients</h3>
+            <ul class="list">
+              <li>2 cups Basmati rice</li>
+              <li>2 cups mixed vegetables (carrots, peas, beans, bell peppers)</li>
+              <li>1 onion, 2 tomatoes, yogurt, oil/ghee, spices, mint leaves</li>
+            </ul>
+            <h3>Process</h3>
+            <p>Fry onion, ginger-garlic paste, add tomatoes, yogurt, veggies, spices, rice. Pressure cook for 2 whistles.</p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px;">
+              <button class="btn ghost" onclick="goToPage(3)">⬅ Back to Menu</button>
+            </div>
+          </div>
+        </div>
+        <div class="col image-col">
+          <img src="vegbiriyni.png" alt="Veg Biryani" class="dish-image" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 6: Sambar Rice -->
+    <section class="page" id="page-6" style="--bg: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600&q=80&auto=format&fit=crop');">
+      <div class="overlay"></div>
+      <div class="content two-col">
+        <div class="col">
+          <h2 class="heading">Sambar Rice</h2>
+          <div class="card glass">
+            <h3>Ingredients</h3>
+            <ul class="list">
+              <li>Toor dal, rice, mixed vegetables, tamarind, sambar powder, mustard, curry leaves</li>
+            </ul>
+            <h3>Process</h3>
+            <p>Cook dal and rice. Prepare sambar with veggies, tamarind, and spices. Mix with rice and temper with mustard and curry leaves.</p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px;">
+              <button class="btn ghost" onclick="goToPage(3)">⬅ Back to Menu</button>
+            </div>
+          </div>
+        </div>
+        <div class="col image-col">
+          <img src="sambarrice.png" alt="Sambar Rice" class="dish-image" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 7: Payasam -->
+    <section class="page" id="page-7" style="--bg: url('https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=1600&q=80&auto=format&fit=crop');">
+      <div class="overlay"></div>
+      <div class="content two-col">
+        <div class="col">
+          <h2 class="heading">Payasam</h2>
+          <div class="card glass">
+            <h3>Ingredients</h3>
+            <ul class="list">
+              <li>Rice, milk, sugar, cardamom, cashews, raisins, ghee</li>
+            </ul>
+            <h3>Process</h3>
+            <p>Roast nuts, simmer milk, add vermicelli/rice, sweeten, garnish.</p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px;">
+              <button class="btn ghost" onclick="goToPage(3)">⬅ Back to Menu</button>
+            </div>
+          </div>
+        </div>
+        <div class="col image-col">
+          <img src="payasam.png" alt="Payasam" class="dish-image" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 8: Sweet Pongal -->
+    <section class="page" id="page-8" style="--bg: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&q=80&auto=format&fit=crop');">
+      <div class="overlay"></div>
+      <div class="content two-col">
+        <div class="col">
+          <h2 class="heading">Sweet Pongal</h2>
+          <div class="card glass">
+            <h3>Ingredients</h3>
+            <ul class="list">
+              <li>Raw rice, moong dal, jaggery, ghee, cashews, raisins, cardamom</li>
+            </ul>
+            <h3>Process</h3>
+            <p>Cook rice & dal, add jaggery syrup, mix with ghee & nuts.</p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px;">
+              <button class="btn ghost" onclick="goToPage(3)">⬅ Back to Menu</button>
+            </div>
+          </div>
+        </div>
+        <div class="col image-col">
+          <img src="sweetpongal.png" alt="Sweet Pongal" class="dish-image" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 9: Importance of Food -->
+    <section class="page" id="page-9" style="--bg: url('https://images.unsplash.com/photo-1506354666786-959d6d497f1a?w=1600&q=80&auto=format&fit=crop');">
+      <div class="overlay"></div>
+      <div class="content narrow">
+        <h2 class="heading">Essential for Life</h2>
+        <p class="lead">Food is essential for human survival, growth, and health, providing energy and nutrients for bodily functions, tissue repair, and fighting illness.</p>
+        <blockquote class="quote ani-fade">“All happiness depends on a leisurely breakfast.”</blockquote>
+        <div class="actions" style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn ghost" onclick="goToPage(3)">⬅ Back to Menu</button>
+          <button class="btn primary" onclick="goToPage(10)">➡ Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 10: Submission Form -->
+    <section class="page" id="page-10" style="--bg: url('https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?w=1600&q=80&auto=format&fit=crop');">
+      <div class="overlay"></div>
+      <div class="content narrow">
+        <h2 class="heading">Share Your Experience</h2>
+        <form id="feedback-form" class="card glass form">
+          <label class="field">
+            <span>Name</span>
+            <input type="text" id="name" placeholder="Your name" required />
+          </label>
+          <label class="field">
+            <span>Feedback</span>
+            <textarea id="feedback" rows="4" placeholder="Share your thoughts" required></textarea>
+          </label>
+          <div class="field">
+            <span>Rating</span>
+            <div class="stars" role="radiogroup" aria-label="Rating">
+              <input type="radio" name="rating" id="star5" value="5" />
+              <label for="star5" title="5 stars">★</label>
+              <input type="radio" name="rating" id="star4" value="4" />
+              <label for="star4" title="4 stars">★</label>
+              <input type="radio" name="rating" id="star3" value="3" />
+              <label for="star3" title="3 stars">★</label>
+              <input type="radio" name="rating" id="star2" value="2" />
+              <label for="star2" title="2 stars">★</label>
+              <input type="radio" name="rating" id="star1" value="1" />
+              <label for="star1" title="1 star">★</label>
+            </div>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button type="button" class="btn ghost" onclick="goToPage(9)">⬅ Back</button>
+            <button type="button" class="btn ghost" onclick="goToPage(1)">🏠 Home</button>
+            <button type="submit" class="btn primary">Submit</button>
+          </div>
+        </form>
+        <p id="thank-you" class="thank-you" aria-live="polite">Thank you for visiting Kitchen Stories with Lahari 💖</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
